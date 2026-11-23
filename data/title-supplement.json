@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T12:32:42.225Z",
+  "generatedAt": "2026-11-23T14:14:12.718Z",
   "sources": [
     "https://unpkg.com/bangumi-data@0.3/dist/data.json",
     "https://raw.githubusercontent.com/soruly/anilist-chinese/master/anilist-chinese.json",
@@ -47254,7 +47254,7 @@
     },
     {
       "id": 30877,
-      "title": "流星花园",
+      "title": "花样男子",
       "native": "",
       "bangumiId": 44328,
       "source": "wikidata-manga",
@@ -57331,6 +57331,14 @@
       "rank": 2
     },
     {
+      "id": 55322,
+      "title": "十九岁二十一岁",
+      "native": "",
+      "bangumiId": 162111,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 55389,
       "title": "童话魔女之森",
       "native": "",
@@ -58747,6 +58755,14 @@
       "rank": 2
     },
     {
+      "id": 67403,
+      "title": "女声男子",
+      "native": "",
+      "bangumiId": 57768,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 67419,
       "title": "Muv-Luv替代全蚀",
       "native": "",
@@ -59489,8 +59505,9 @@
       "id": 75275,
       "title": "狂野少女",
       "native": "",
+      "bangumiId": 84022,
       "source": "wikidata-manga",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 75353,
@@ -60883,6 +60900,14 @@
       "title": "我的英雄学院",
       "native": "",
       "bangumiId": 122003,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 85489,
+      "title": "地狱三头犬的日常",
+      "native": "",
+      "bangumiId": 128298,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -66729,7 +66754,7 @@
       "id": 98277,
       "title": "伯纳德小姐说",
       "native": "",
-      "bangumiId": 185420,
+      "bangumiId": 161377,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -68847,6 +68872,13 @@
       "native": "博多豚骨ラーメンズ",
       "bangumiId": 219568,
       "source": "bangumi-data"
+    },
+    {
+      "id": 99484,
+      "title": "那个人。后来…",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 99486,
@@ -71404,6 +71436,14 @@
       "title": "战姬绝唱SYMPHOGEAR AXZ SP",
       "native": "",
       "source": "anilist-chinese"
+    },
+    {
+      "id": 101107,
+      "title": "周刊少年小八",
+      "native": "",
+      "bangumiId": 235423,
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 101115,
@@ -75700,6 +75740,13 @@
       "rank": 3
     },
     {
+      "id": 105127,
+      "title": "恋爱与国会",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 105142,
       "title": "相合之物",
       "native": "",
@@ -76843,6 +76890,7 @@
       "id": 106929,
       "title": "觉醒吧，铲屎官！",
       "native": "",
+      "bangumiId": 331960,
       "source": "wikidata-manga",
       "rank": 3
     },
@@ -89264,6 +89312,14 @@
       "source": "anilist-chinese"
     },
     {
+      "id": 130668,
+      "title": "热血夏日",
+      "native": "",
+      "bangumiId": 331959,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 130687,
       "title": "不时轻声地以俄语遮羞的邻座艾莉同学",
       "native": "",
@@ -93234,6 +93290,13 @@
       "bangumiId": 385739,
       "source": "wikidata-manga",
       "rank": 3
+    },
+    {
+      "id": 141680,
+      "title": "不会伤害你",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 141774,
@@ -98186,13 +98249,6 @@
       "native": "",
       "source": "wikidata-manga",
       "rank": 3
-    },
-    {
-      "id": 158916,
-      "title": "武士生死斗",
-      "native": "",
-      "source": "wikidata-manga",
-      "rank": 2
     },
     {
       "id": 158926,
@@ -110666,6 +110722,12 @@
     {
       "id": 214426,
       "title": "甲铁城的卡巴内里 无名烂漫",
+      "native": "",
+      "source": "anilist-chinese"
+    },
+    {
+      "id": 214443,
+      "title": "ヒトリ妻",
       "native": "",
       "source": "anilist-chinese"
     },
