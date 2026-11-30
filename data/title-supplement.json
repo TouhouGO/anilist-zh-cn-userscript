@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T14:14:12.718Z",
+  "generatedAt": "2026-11-30T15:03:38.679Z",
   "sources": [
     "https://unpkg.com/bangumi-data@0.3/dist/data.json",
     "https://raw.githubusercontent.com/soruly/anilist-chinese/master/anilist-chinese.json",
@@ -13086,9 +13086,10 @@
     },
     {
       "id": 2593,
-      "title": "空之境界 俯瞰风景",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第一章 俯瞰风景",
+      "native": "劇場版 空の境界 第一章 俯瞰風景",
+      "bangumiId": 233,
+      "source": "bangumi-data"
     },
     {
       "id": 2594,
@@ -17426,15 +17427,17 @@
     },
     {
       "id": 3782,
-      "title": "空之境界 杀人考察(前)",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第二章 杀人考察（前）",
+      "native": "劇場版 空の境界 第二章 殺人考察(前)",
+      "bangumiId": 812,
+      "source": "bangumi-data"
     },
     {
       "id": 3783,
-      "title": "空之境界 痛觉残留",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第三章 痛觉残留",
+      "native": "劇場版 空の境界 第三章 痛覚残留",
+      "bangumiId": 767,
+      "source": "bangumi-data"
     },
     {
       "id": 3784,
@@ -18750,15 +18753,17 @@
     },
     {
       "id": 4280,
-      "title": "空之境界 伽蓝之洞",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第四章 伽蓝之洞",
+      "native": "劇場版 空の境界 第四章 伽藍の洞",
+      "bangumiId": 766,
+      "source": "bangumi-data"
     },
     {
       "id": 4282,
-      "title": "空之境界 矛盾螺旋",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第五章 矛盾螺旋",
+      "native": "劇場版 空の境界 第五章 矛盾螺旋",
+      "bangumiId": 1333,
+      "source": "bangumi-data"
     },
     {
       "id": 4286,
@@ -20782,15 +20787,17 @@
     },
     {
       "id": 5204,
-      "title": "空之境界 忘却录音",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第六章 忘却录音",
+      "native": "劇場版 空の境界 第六章 忘却録音",
+      "bangumiId": 2225,
+      "source": "bangumi-data"
     },
     {
       "id": 5205,
-      "title": "空之境界 杀人考察(后)",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 第七章 杀人考察（后）",
+      "native": "劇場版 空の境界 第七章 殺人考察(後)",
+      "bangumiId": 3423,
+      "source": "bangumi-data"
     },
     {
       "id": 5208,
@@ -23901,9 +23908,10 @@
     },
     {
       "id": 6954,
-      "title": "空之境界",
-      "native": "",
-      "source": "anilist-chinese"
+      "title": "剧场版 空之境界 终章 空之境界",
+      "native": "劇場版 空の境界 終章 空の境界",
+      "bangumiId": 11629,
+      "source": "bangumi-data"
     },
     {
       "id": 6956,
@@ -48421,6 +48429,7 @@
       "id": 31401,
       "title": "间之楔",
       "native": "",
+      "bangumiId": 19088,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -49049,6 +49058,14 @@
       "title": "橘行星之恋",
       "native": "",
       "bangumiId": 96557,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 31765,
+      "title": "午夜女豹",
+      "native": "",
+      "bangumiId": 155951,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -49878,6 +49895,13 @@
       "title": "烈爱罪人",
       "native": "",
       "bangumiId": 136949,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 33350,
+      "title": "羽球小子",
+      "native": "",
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -50757,6 +50781,14 @@
       "rank": 2
     },
     {
+      "id": 34455,
+      "title": "龙族花印记",
+      "native": "",
+      "bangumiId": 76737,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 34456,
       "title": "铃铃妹妹！",
       "native": "",
@@ -50966,6 +50998,14 @@
       "rank": 3
     },
     {
+      "id": 35000,
+      "title": "言祀巫女与言灵魔女",
+      "native": "",
+      "bangumiId": 51918,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 35039,
       "title": "邪道",
       "native": "",
@@ -51004,6 +51044,14 @@
       "rank": 2
     },
     {
+      "id": 35202,
+      "title": "机动战士海盗GUNDAM",
+      "native": "",
+      "bangumiId": 44596,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 35203,
       "title": "机动战士海盗GUNDAM~骷髅之心~",
       "native": "",
@@ -51025,6 +51073,14 @@
       "native": "",
       "source": "wikidata-manga",
       "rank": 3
+    },
+    {
+      "id": 35220,
+      "title": "依恋你的指温",
+      "native": "",
+      "bangumiId": 29744,
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 35228,
@@ -51574,6 +51630,14 @@
       "id": 36865,
       "title": "アンドロイド・アナ MAICO 2010",
       "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 36891,
+      "title": "盖特机器人飞焰 〜THE EARTH SUICIDE〜",
+      "native": "",
+      "bangumiId": 315287,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -52546,6 +52610,14 @@
       "rank": 2
     },
     {
+      "id": 39702,
+      "title": "鬼骄",
+      "native": "",
+      "bangumiId": 34061,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 39705,
       "title": "银河铁道999",
       "native": "",
@@ -52580,6 +52652,14 @@
       "id": 39727,
       "title": "OUTCODE 超能搜查官",
       "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 39730,
+      "title": "鬼姬VS",
+      "native": "",
+      "bangumiId": 28413,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -53679,6 +53759,14 @@
       "rank": 2
     },
     {
+      "id": 42445,
+      "title": "圣结晶传说",
+      "native": "",
+      "bangumiId": 23219,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 42450,
       "title": "银白荣跃",
       "native": "",
@@ -53817,7 +53905,7 @@
     },
     {
       "id": 42854,
-      "title": "魔法禁书目录",
+      "title": "魔法的禁书目录",
       "native": "",
       "source": "wikidata-manga",
       "rank": 3
@@ -54541,6 +54629,13 @@
       "rank": 3
     },
     {
+      "id": 45200,
+      "title": "新本格魔法少女莉丝佳",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 45205,
       "title": "绝园的暴风雨",
       "native": "",
@@ -54584,6 +54679,13 @@
       "bangumiId": 54706,
       "source": "wikidata-manga",
       "rank": 3
+    },
+    {
+      "id": 45449,
+      "title": "魔影紫光",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 45469,
@@ -55828,6 +55930,14 @@
       "rank": 3
     },
     {
+      "id": 50173,
+      "title": "眼镜女友",
+      "native": "",
+      "bangumiId": 23210,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 50225,
       "title": "梦之雫、黄金鸟笼",
       "native": "",
@@ -56902,6 +57012,14 @@
       "rank": 2
     },
     {
+      "id": 53866,
+      "title": "向日葵 〜健一传奇〜",
+      "native": "",
+      "bangumiId": 69989,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 53868,
       "title": "无限斯特拉托斯",
       "native": "",
@@ -57036,6 +57154,13 @@
       "native": "",
       "source": "wikidata-manga",
       "rank": 3
+    },
+    {
+      "id": 54390,
+      "title": "老爸的第二春",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 54450,
@@ -57552,6 +57677,13 @@
       "bangumiId": 20249,
       "source": "wikidata-manga",
       "rank": 3
+    },
+    {
+      "id": 56146,
+      "title": "小诚",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 56157,
@@ -58189,6 +58321,14 @@
       "rank": 2
     },
     {
+      "id": 62273,
+      "title": "花样能乐师",
+      "native": "",
+      "bangumiId": 117115,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 62315,
       "title": "生化危机之马尔哈维的欲望",
       "native": "",
@@ -58737,6 +58877,13 @@
       "title": "预告犯",
       "native": "",
       "bangumiId": 52487,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 67223,
+      "title": "开漫－啦！",
+      "native": "",
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -62888,6 +63035,13 @@
       "rank": 2
     },
     {
+      "id": 87382,
+      "title": "成群结伴！西顿学园",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 87384,
       "title": "献祭公主与兽王",
       "native": "",
@@ -62900,6 +63054,13 @@
       "title": "GRAND BLUE碧蓝之海",
       "native": "",
       "bangumiId": 118165,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 87405,
+      "title": "可以不可以－别扭大人的Share House－",
+      "native": "",
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -63656,6 +63817,13 @@
       "native": "",
       "source": "wikidata-manga",
       "rank": 3
+    },
+    {
+      "id": 90306,
+      "title": "天才保姆．阿银！",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 90310,
@@ -64635,6 +64803,14 @@
       "bangumiId": 249058,
       "source": "wikidata-manga",
       "rank": 2
+    },
+    {
+      "id": 95579,
+      "title": "猫原",
+      "native": "",
+      "bangumiId": 160367,
+      "source": "wikidata-manga",
+      "rank": 3
     },
     {
       "id": 95697,
@@ -66927,6 +67103,14 @@
       "rank": 3
     },
     {
+      "id": 98354,
+      "title": "人形之国",
+      "native": "",
+      "bangumiId": 182183,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 98370,
       "title": "佐佐木与宫野",
       "native": "",
@@ -67005,6 +67189,13 @@
       "native": "デジモンアドベンチャー tri. 第5章「共生」",
       "bangumiId": 192203,
       "source": "bangumi-data"
+    },
+    {
+      "id": 98407,
+      "title": "ルートエンド",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 98416,
@@ -69850,6 +70041,13 @@
       "source": "bangumi-data"
     },
     {
+      "id": 100138,
+      "title": "贤者大叔的异世界生活日记",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 100143,
       "title": "彼得·格里尔的贤者时间",
       "native": "",
@@ -70276,6 +70474,13 @@
       "native": "俺が好きなのは妹だけど妹じゃない",
       "bangumiId": 228255,
       "source": "bangumi-data"
+    },
+    {
+      "id": 100383,
+      "title": "恋爱可以持续到天长地久",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 100388,
@@ -72195,6 +72400,14 @@
       "rank": 2
     },
     {
+      "id": 101420,
+      "title": "X光室的奇迹",
+      "native": "",
+      "bangumiId": 185396,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 101424,
       "title": "智龙迷城",
       "native": "パズドラ",
@@ -72940,6 +73153,14 @@
       "id": 101860,
       "title": "EDEN'S ZERO",
       "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 101864,
+      "title": "骑乘之王",
+      "native": "",
+      "bangumiId": 248086,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -74334,6 +74555,14 @@
       "source": "bangumi-data"
     },
     {
+      "id": 103559,
+      "title": "欢迎光临，千岁酱",
+      "native": "",
+      "bangumiId": 243910,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 103572,
       "title": "五等分的新娘",
       "native": "五等分の花嫁",
@@ -75386,6 +75615,14 @@
       "source": "bangumi-data"
     },
     {
+      "id": 104676,
+      "title": "土下座跪求给看",
+      "native": "",
+      "bangumiId": 240577,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 104677,
       "title": "她的沈清",
       "native": "",
@@ -75521,6 +75758,13 @@
       "rank": 2
     },
     {
+      "id": 104780,
+      "title": "伦理课堂。",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 104818,
       "title": "身为暗杀者的我明显比勇者还强",
       "native": "",
@@ -75612,6 +75856,13 @@
       "rank": 3
     },
     {
+      "id": 104978,
+      "title": "宇宙战舰提拉米斯",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 104979,
       "title": "一脸嫌弃表情的妹子给你看胖次2",
       "native": "嫌な顔されながらおパンツ見せてもらいたい２",
@@ -75637,6 +75888,13 @@
       "title": "PSYCHO-PASS Sinners of the System Case 3 - 在恩怨的彼方＿＿",
       "native": "",
       "source": "anilist-chinese"
+    },
+    {
+      "id": 104998,
+      "title": "Trace～科搜研之男～",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 105011,
@@ -75949,6 +76207,13 @@
       "source": "bangumi-data"
     },
     {
+      "id": 105390,
+      "title": "噪音",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 105391,
       "title": "一骑当千 Western Wolves",
       "native": "一騎当千 Western Wolves",
@@ -76138,6 +76403,13 @@
     {
       "id": 105689,
       "title": "BADON天堂烟馆",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 105723,
+      "title": "这个勇者明明超TUEEE却过度谨慎",
       "native": "",
       "source": "wikidata-manga",
       "rank": 2
@@ -78305,6 +78577,14 @@
       "rank": 2
     },
     {
+      "id": 108695,
+      "title": "直到我成为女生为止",
+      "native": "",
+      "bangumiId": 283967,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 108713,
       "title": "满溢的水果挞",
       "native": "おちこぼれフルーツタルト",
@@ -78778,6 +79058,14 @@
       "native": "エデン",
       "bangumiId": 280654,
       "source": "bangumi-data"
+    },
+    {
+      "id": 109229,
+      "title": "左撇子艾伦",
+      "native": "",
+      "bangumiId": 227223,
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 109253,
@@ -82536,6 +82824,14 @@
       "source": "bangumi-data"
     },
     {
+      "id": 114976,
+      "title": "蓝溪镇",
+      "native": "",
+      "bangumiId": 311122,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 114977,
       "title": "青春兵器NO.1",
       "native": "",
@@ -83296,6 +83592,22 @@
       "native": "爆丸アーマードアライアンス",
       "bangumiId": 303551,
       "source": "bangumi-data"
+    },
+    {
+      "id": 116478,
+      "title": "排队女神～拉面食游记～",
+      "native": "",
+      "bangumiId": 302342,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 116527,
+      "title": "拉面再游记",
+      "native": "",
+      "bangumiId": 355276,
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 116534,
@@ -84716,6 +85028,14 @@
       "source": "bangumi-data"
     },
     {
+      "id": 119664,
+      "title": "在回家之后重新开始",
+      "native": "",
+      "bangumiId": 271782,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 119675,
       "title": "通灵王",
       "native": "SHAMAN KING",
@@ -85367,6 +85687,13 @@
       "rank": 2
     },
     {
+      "id": 121363,
+      "title": "性的剧药：开发成淫荡不已的身体",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 121415,
       "title": "据幸存的六人所述",
       "native": "",
@@ -85422,6 +85749,14 @@
       "bangumiId": 122712,
       "source": "wikidata-manga",
       "rank": 2
+    },
+    {
+      "id": 121541,
+      "title": "龙与莓",
+      "native": "",
+      "bangumiId": 305506,
+      "source": "wikidata-manga",
+      "rank": 3
     },
     {
       "id": 121565,
@@ -86193,6 +86528,14 @@
       "title": "茉莉花官吏传",
       "native": "",
       "bangumiId": 242003,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 123223,
+      "title": "沉迷百合漫画的咲星大小姐",
+      "native": "",
+      "bangumiId": 186246,
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -89567,6 +89910,14 @@
       "source": "anilist-chinese"
     },
     {
+      "id": 131253,
+      "title": "有兽焉",
+      "native": "",
+      "bangumiId": 310082,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 131264,
       "title": "半妖的夜叉姬 第二季",
       "native": "半妖の夜叉姫 弐の章",
@@ -89593,6 +89944,14 @@
       "native": "わしも-wasimo-(第7シリーズ)",
       "bangumiId": 279469,
       "source": "bangumi-data"
+    },
+    {
+      "id": 131470,
+      "title": "江户Moiselle",
+      "native": "",
+      "bangumiId": 321305,
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 131477,
@@ -90271,6 +90630,14 @@
       "native": "バトルスピリッツミラージュ",
       "bangumiId": 354780,
       "source": "bangumi-data"
+    },
+    {
+      "id": 132897,
+      "title": "烧窑的话也要马克杯",
+      "native": "",
+      "bangumiId": 323849,
+      "source": "wikidata-manga",
+      "rank": 2
     },
     {
       "id": 132914,
@@ -92770,8 +93137,9 @@
       "id": 140407,
       "title": "史诗级领地设计师",
       "native": "",
+      "bangumiId": 376012,
       "source": "wikidata-manga",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": 140429,
@@ -97000,6 +97368,13 @@
       "title": "双星的天剑士",
       "native": "",
       "bangumiId": 401601,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
+      "id": 154743,
+      "title": "酷妹当家",
+      "native": "",
       "source": "wikidata-manga",
       "rank": 2
     },
@@ -102122,6 +102497,7 @@
       "id": 172166,
       "title": "卖药的皇太子",
       "native": "",
+      "bangumiId": 493411,
       "source": "wikidata-manga",
       "rank": 3
     },
@@ -104709,6 +105085,13 @@
       "source": "anilist-chinese"
     },
     {
+      "id": 180541,
+      "title": "冰河末世，我囤积了百亿物资",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
       "id": 180599,
       "title": "香蕉喵游世界",
       "native": "ばなにゃ あらうんど ざ わーるど",
@@ -107087,9 +107470,18 @@
       "source": "bangumi-data"
     },
     {
+      "id": 189049,
+      "title": "暗之土鬼",
+      "native": "",
+      "bangumiId": 155803,
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 189051,
       "title": "大丰收呢，魔王大人",
       "native": "",
+      "bangumiId": 547871,
       "source": "wikidata-manga",
       "rank": 3
     },
@@ -109495,8 +109887,9 @@
     {
       "id": 205896,
       "title": "和没有信徒的女神大人一起攻略异世界",
-      "native": "",
-      "source": "anilist-chinese"
+      "native": "信者ゼロの女神サマと始める異世界攻略",
+      "bangumiId": 621073,
+      "source": "bangumi-data"
     },
     {
       "id": 205909,
@@ -110138,6 +110531,13 @@
       "source": "bangumi-data"
     },
     {
+      "id": 210422,
+      "title": "阿六的怪奇之家",
+      "native": "",
+      "source": "wikidata-manga",
+      "rank": 2
+    },
+    {
       "id": 210473,
       "title": "极恶顽暴",
       "native": "",
@@ -110464,8 +110864,9 @@
     {
       "id": 213457,
       "title": "愚者之夜",
-      "native": "",
-      "source": "anilist-chinese"
+      "native": "フールナイト",
+      "bangumiId": 661692,
+      "source": "bangumi-data"
     },
     {
       "id": 213458,
@@ -110928,6 +111329,13 @@
       "title": "变换的她们",
       "native": "",
       "bangumiId": 717119,
+      "source": "wikidata-manga",
+      "rank": 3
+    },
+    {
+      "id": 219291,
+      "title": "BARTLET FAIRY BASSLET",
+      "native": "",
       "source": "wikidata-manga",
       "rank": 3
     }
